@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>9ja Station Blog - Entertainment, Celebrity Gist, Memes, Trending</title>
+<meta name="description" content="Read the latest Entertainment News, Celebrity Gist, Memes, and Trending Naija content on 9ja Station Blog." />
+<meta name="keywords" content="9ja Station blog, Naija memes, Nigeria entertainment, Celebrity gist, Trending news" />
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans">
+<!-- Navbar -->
+<header class="bg-green-600 text-white shadow-md">
+<div class="container mx-auto flex justify-between items-center py-4 px-6">
+<a href="index.html" class="flex items-center">
+<img src="images/logo.png" alt="9ja Station Logo" class="h-10 w-10 mr-2">
+<span class="text-xl font-bold">9ja Station</span>
+</a>
+<!-- Mobile menu button -->
+<button id="menu-btn" class="md:hidden text-white focus:outline-none">
+☰
+</button>
+<!-- Nav Links -->
+<nav id="nav-links" class="space-x-4 hidden md:flex">
+<a href="index.html" class="hover:underline">Home</a>
+<a href="blog.html" class="hover:underline font-semibold">Blog</a>
+<a href="about.html" class="hover:underline">About</a>
+<a href="contact.html" class="hover:underline">Contact</a>
+</nav>
+</div>
+</header>
+<!-- Blog Header -->
+<section class="bg-white shadow-md py-12">
+<div class="container mx-auto text-center">
+<h1 class="text-3xl font-bold text-gray-800">Latest Posts</h1>
+<p class="text-gray-600 mt-2">Catch up on Entertainment, Celebrity Gist, Memes, and Trending Naija.</p>
+</div>
+</section>
+<!-- Blog Categories -->
+<main class="container mx-auto py-12 px-6 grid lg:grid-cols-3 gap-8">
+<!-- Entertainment -->
+<section class="bg-white rounded-lg shadow-md overflow-hidden">
+<img src="images/entertainment.jpg" alt="Entertainment News" class="w-full h-48 object-cover">
+<div class="p-6">
+<h2 class="text-xl font-bold mb-2">Entertainment News</h2>
+<ul class="space-y-2 blog-post">
+<li><a href="#">🎬 Wizkid drops a new track shaking the industry</a></li>
+<li><a href="#">🎤 Top 10 concerts happening this weekend</a></li>
+<li><a href="#">📺 Nollywood movie breaks records nationwide</a></li>
+</ul>
+</div>
+</section>
+<!-- Celebrity -->
+<section class="bg-white rounded-lg shadow-md overflow-hidden">
+<img src="images/celebrity.jpg" alt="Celebrity Gist" class="w-full h-48 object-cover">
+<div class="p-6">
+<h2 class="text-xl font-bold mb-2">Celebrity Gist</h2>
+<ul class="space-y-2 blog-post">
+<li><a href="#">💃 Tiwa Savage spotted at exclusive Lagos party</a></li>
+<li><a href="#">🔥 Davido reacts to viral social media trend</a></li>
+<li><a href="#">👑 Burna Boy nominated for another international award</a></li>
+</ul>
+</div>
+</section>
+<!-- Memes -->
+<section class="bg-white rounded-lg shadow-md overflow-hidden">
+<img src="images/memes.jpg" alt="Memes and Funny Videos" class="w-full h-48 object-cover">
+<div class="p-6">
+<h2 class="text-xl font-bold mb-2">Memes & Funny Videos</h2>
+<ul class="space-y-2 blog-post">
+<li><a href="#">😂 The ultimate “No food for lazy man” meme</a></li>
+<li><a href="#">🤣 Hilarious video of student life in Lagos hostel</a></li>
+<li><a href="#">😅 Trending “Shalaye Nation” meme explained</a></li>
+</ul>
+</div>
+</section>
+<!-- Trending -->
+<section class="bg-white rounded-lg shadow-md overflow-hidden lg:col-span-3">
+<img src="images/trending.jpg" alt="Trending Naija" class="w-full h-72 object-cover">
+<div class="p-6">
+<h2 class="text-xl font-bold mb-2">Trending Naija</h2>
+<ul class="space-y-2 blog-post">
+<li><a href="#">🇳🇬 Nigeria celebrates Independence Day in grand style</a></li>
+<li><a href="#">⚽ Super Eagles secure a place in AFCON finals</a></li>
+<li><a href="#">🚀 Lagos youths making waves in tech & creativity</a></li>
+</ul>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-green-600 text-white py-6">
+<div class="container mx-auto text-center">
+<p>&copy; 2025 9ja Station Blog. All rights reserved.</p>
+</div>
+</footer>
+<!-- Script -->
+<script src="script.js"></script>
+</body>
+</html>
